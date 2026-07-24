@@ -1,0 +1,13 @@
+{
+  "name": "fundoshi-llc",
+  "owner": {
+    "name": "fundoshi LLC"
+  },
+  "plugins": [
+    {
+      "name": "fundoshi-tools",
+      "source": "./plugins/fundoshi-tools",
+      "description": "fundoshi-llcで共通利用するスキル集"
+    }
+  ]
+}

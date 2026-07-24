@@ -1,0 +1,9 @@
+{
+  "name": "fundoshi-tools",
+  "description": "fundoshi-llcで共通利用するスキル集",
+  "version": "1.0.0",
+  "author": {
+    "name": "fundoshi LLC"
+  },
+  "repository": "https://github.com/fundoshi-llc/claude-plugins"
+}
