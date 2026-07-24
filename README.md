@@ -1,8 +1,8 @@
 # fundoshi-llc Claude Plugins
 
-fundoshi-llcで共通利用するClaude Codeプラグイン集です。
+Common Claude Code plugins for fundoshi-llc.
 
-## インストール
+## Install
 
 ```shell
 /plugin marketplace add fundoshi-llc/claude-plugins
@@ -10,20 +10,15 @@ fundoshi-llcで共通利用するClaude Codeプラグイン集です。
 /reload-plugins
 ```
 
-## スキル一覧
+## Skills
 
 ### `fundoshi-tools`
 
-| スキル | 説明 | 使い方 |
-|--------|------|--------|
-| `figma-make-migrate` | Figma Make (Vite + React Router) を Next.js 16 App Router + SSG へ移行 | `/fundoshi-tools:figma-make-migrate <path>` |
+| Skill | Description | Usage |
+|-------|-------------|-------|
+| `figma-make-migrate` | Migrate Figma Make (Vite + React Router) to Next.js 16 App Router + SSG | `/fundoshi-tools:figma-make-migrate <path>` |
+| `nextjs-new` | Scaffold a Next.js 16 App Router + SSG + pnpm project | `/fundoshi-tools:nextjs-new <project-name>` |
 
-## 開発
+## Adding a new skill
 
-新しいスキルを追加する場合：
-
-```
-plugins/fundoshi-tools/skills/<skill-name>/SKILL.md
-```
-
-を作成し、`marketplace.json` を更新してください。
+Create `plugins/fundoshi-tools/skills/<skill-name>/SKILL.md` and update `marketplace.json` if needed.
